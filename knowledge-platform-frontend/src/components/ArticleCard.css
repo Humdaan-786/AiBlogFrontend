@@ -1,0 +1,85 @@
+.article-card {
+    cursor: default;
+}
+
+.article-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+}
+
+.article-date {
+    font-size: 0.78rem;
+    color: var(--color-text-faint);
+}
+
+.article-title {
+    display: block;
+    margin-bottom: var(--space-3);
+}
+
+.article-title h3 {
+    color: var(--color-text);
+    font-size: 1.1rem;
+    transition: color var(--transition);
+    line-height: 1.4;
+}
+
+.article-title:hover h3 {
+    color: var(--color-primary);
+}
+
+.article-excerpt {
+    font-size: 0.88rem;
+    color: var(--color-text-muted);
+    line-height: 1.65;
+    margin-bottom: var(--space-4);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.article-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-5);
+}
+
+.tag {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    background: var(--color-surface-2);
+    padding: 2px 10px;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-mono);
+}
+
+.article-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+    margin-top: auto;
+}
+
+.article-author {
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.author-dot {
+    color: var(--color-accent);
+    font-size: 0.6rem;
+}
+
+.article-actions {
+    display: flex;
+    gap: var(--space-2);
+}
